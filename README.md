@@ -8,15 +8,19 @@ Thư mục `projects/_template` là một **video demo 12 giây** chạy đượ
 
 ---
 
-## Tải bộ công cụ
-
-Trên trang GitHub này bấm nút xanh **Code** → **Download ZIP**, giải nén ra một chỗ dễ nhớ (vd `D:intage-paper-style`). Biết dùng git thì `git clone` cũng được.
-
-## Cách nhanh: để Claude cài giúp
+## Cách nhanh: để Claude tải và cài giúp
 
 1. Tải app Claude cho máy tính ở https://claude.com/download và cài như phần mềm bình thường.
-2. Mở Claude, chuyển sang tab **Code** trên thanh công cụ (cần gói trả phí, ví dụ Claude Pro), chọn thư mục này.
-3. Mở file **`prompt-setup.md`**, copy nguyên đoạn trong khung, dán vào ô chat rồi bấm đồng ý khi nó hỏi. Nó cài HyperFrames, Three.js, GSAP, Rough.js, Kokoro, Whisper, FFmpeg... và render thử video demo.
+2. Mở Claude, chuyển sang tab **Code** trên thanh công cụ (cần gói trả phí, ví dụ Claude Pro), chọn một thư mục để chứa bộ công cụ (vd ổ `D:\`).
+3. Copy đoạn dưới, dán vào ô chat rồi bấm đồng ý khi nó hỏi. Nó tải repo này về, cài HyperFrames, Three.js, GSAP, Rough.js, Kokoro, Whisper, FFmpeg... và render thử video demo (lần đầu tải khoảng 3 GB).
+
+```
+Cài giúp mình repo https://github.com/dvthao1998/vintage-paper-style: tải về thư mục đang mở (git clone; máy chưa có git thì tải file ZIP của repo rồi giải nén thành thư mục vintage-paper-style), rồi vào thư mục đó làm đúng các bước trong file prompt-setup.md.
+```
+
+4. Cài xong, mở **cuộc trò chuyện mới**, chọn thư mục `vintage-paper-style` rồi bắt đầu (mục 3).
+
+Tự tải tay cũng được: bấm nút xanh **Code** → **Download ZIP**, giải nén, mở thư mục đó trong tab Code rồi dán khung lệnh trong `prompt-setup.md`.
 
 Dùng ChatGPT (Codex) hay Antigravity cũng được: mở thư mục này trong agent đó, nó đọc `AGENTS.md`.
 
