@@ -1,0 +1,674 @@
+{
+  "crumple": {
+    "file": "crumple.mp3",
+    "duration": 2.3,
+    "use": "Vò giấy — chuyển cảnh paperCrumple (đặt lúc bắt đầu chuyển cảnh)",
+    "license": "CC0 1.0 (public domain, không cần ghi nguồn)",
+    "source": "https://freesound.org/people/razrox/sounds/197179"
+  },
+  "tear": {
+    "file": "tear.mp3",
+    "duration": 0.37,
+    "use": "Xé giấy ngắn — chuyển cảnh paperTear",
+    "license": "CC0 1.0 (public domain, không cần ghi nguồn)",
+    "source": "https://freesound.org/people/afleetingspeck/sounds/140461"
+  },
+  "pageturn": {
+    "file": "pageturn.mp3",
+    "duration": 1.55,
+    "use": "Lật trang — chuyển cảnh pageCurl",
+    "license": "CC0 1.0 (public domain, không cần ghi nguồn)",
+    "source": "https://freesound.org/people/davidbain/sounds/136778"
+  },
+  "fold": {
+    "file": "fold.mp3",
+    "duration": 0.8,
+    "use": "Gấp giấy — chuyển cảnh mapFold",
+    "license": "CC0 1.0 (public domain, không cần ghi nguồn)",
+    "source": "https://freesound.org/people/XTYL33/sounds/68224"
+  },
+  "whoosh": {
+    "file": "whoosh.mp3",
+    "duration": 0.49,
+    "use": "Vút ngắn 0.5 s — zoom match-cut, chữ lớn bay vào",
+    "license": "CC0 1.0 (public domain, không cần ghi nguồn)",
+    "source": "https://freesound.org/people/qubodup/sounds/60026"
+  },
+  "swipe": {
+    "file": "swipe.mp3",
+    "duration": 0.45,
+    "use": "Quẹt nhẹ 0.4 s — chuyển cảnh slide",
+    "license": "CC0 1.0 (public domain, không cần ghi nguồn)",
+    "source": "https://freesound.org/people/qubodup/sounds/60007"
+  },
+  "deep-whoosh": {
+    "file": "deep-whoosh.mp3",
+    "duration": 1.7,
+    "use": "Vút trầm 1.7 s — chuyển cảnh lớn / mở hook short",
+    "license": "CC0 1.0 (public domain, không cần ghi nguồn)",
+    "source": "https://freesound.org/people/Kinoton/sounds/351256"
+  },
+  "pop": {
+    "file": "pop.mp3",
+    "duration": 0.7,
+    "use": "Pop — bảng số liệu, bộ đếm bật ra",
+    "license": "CC0 1.0 (public domain, không cần ghi nguồn)",
+    "source": "https://freesound.org/people/DuffyBro/sounds/319107"
+  },
+  "sparkle": {
+    "file": "sparkle.mp3",
+    "duration": 2.2,
+    "use": "Lấp lánh — vật sáng lóe (gót đỏ, lưỡi dao)",
+    "license": "CC0 1.0 (public domain, không cần ghi nguồn)",
+    "source": "https://freesound.org/people/MATRIXXX_/sounds/462095"
+  },
+  "typewriter": {
+    "file": "typewriter.mp3",
+    "duration": 2.5,
+    "use": "Máy đánh chữ 2.5 s — thẻ năm/địa danh Special Elite (cắt theo độ dài gõ)",
+    "license": "CC0 1.0 (public domain, không cần ghi nguồn)",
+    "source": "https://freesound.org/people/fellwell5/sounds/170546"
+  },
+  "impact": {
+    "file": "impact.mp3",
+    "duration": 2.55,
+    "use": "Va đập trầm — số liệu sốc (cột tụt, con số lớn)",
+    "license": "CC0 1.0 (public domain, không cần ghi nguồn)",
+    "source": "https://freesound.org/people/chriskalos/sounds/172779"
+  },
+  "stamp": {
+    "file": "stamp.mp3",
+    "duration": 0.5,
+    "use": "Đóng dấu — con dấu Rough.js",
+    "license": "CC0 1.0 (public domain, không cần ghi nguồn)",
+    "source": "https://freesound.org/people/whammy/sounds/514486"
+  },
+  "flash": {
+    "file": "flash.mp3",
+    "duration": 1,
+    "use": "Flash bột + màn trập máy ảnh cổ (thế kỷ 19)",
+    "license": "CC0 1.0 (public domain, không cần ghi nguồn)",
+    "source": "https://freesound.org/people/Werra/sounds/232130"
+  },
+  "shutter": {
+    "file": "shutter.mp3",
+    "duration": 0.5,
+    "use": "Màn trập máy ảnh hiện đại — paparazzi, cameraFlash",
+    "license": "CC0 1.0 (public domain, không cần ghi nguồn)",
+    "source": "https://freesound.org/people/Kodack/sounds/271010"
+  },
+  "gallop": {
+    "file": "gallop.mp3",
+    "duration": 11.85,
+    "use": "Vó ngựa phi 12 s (nền)",
+    "license": "CC0 1.0 (public domain, không cần ghi nguồn)",
+    "source": "https://freesound.org/people/HebronTheatre/sounds/197212"
+  },
+  "crowd": {
+    "file": "crowd.mp3",
+    "duration": 12,
+    "use": "Đám đông rì rầm 12 s (nền)",
+    "license": "CC0 1.0 (public domain, không cần ghi nguồn)",
+    "source": "https://freesound.org/people/craigsmith/sounds/675068"
+  },
+  "heels": {
+    "file": "heels.mp3",
+    "duration": 6.75,
+    "use": "Bước chân giày trên sàn đá 6.7 s",
+    "license": "CC0 1.0 (public domain, không cần ghi nguồn)",
+    "source": "https://freesound.org/people/ragamuffin/sounds/118984"
+  },
+  "mud": {
+    "file": "mud.mp3",
+    "duration": 2.5,
+    "use": "Bước chân lội bùn 2.5 s",
+    "license": "CC0 1.0 (public domain, không cần ghi nguồn)",
+    "source": "https://freesound.org/people/jonccox/sounds/231317"
+  },
+  "thud": {
+    "file": "thud.mp3",
+    "duration": 0.39,
+    "use": "Tiếng cộp ngắn — va chạm, giẫm chân",
+    "license": "CC0 1.0 (public domain, không cần ghi nguồn)",
+    "source": "https://freesound.org/people/kyles/sounds/454222"
+  },
+  "sea": {
+    "file": "sea.mp3",
+    "duration": 12,
+    "use": "Sóng biển nhẹ + chim biển 12 s (nền cảnh cảng)",
+    "license": "CC0 1.0 (public domain, không cần ghi nguồn)",
+    "source": "https://freesound.org/people/jackmichaelking/sounds/518637"
+  },
+  "burn": {
+    "file": "burn.mp3",
+    "duration": 2.4,
+    "use": "Lửa bén giấy, lách tách — chuyển cảnh burn (đặt lúc bắt đầu chuyển cảnh)",
+    "license": "CC0 1.0 (public domain, không cần ghi nguồn)",
+    "source": "https://freesound.org/s/181563/"
+  },
+  "drip": {
+    "file": "drip.mp3",
+    "duration": 0.47,
+    "use": "Một giọt nước/mực rơi — chuyển cảnh inkBleed (đặt lúc bắt đầu chuyển cảnh)",
+    "license": "CC0 1.0 (public domain, không cần ghi nguồn)",
+    "source": "https://freesound.org/s/174718/"
+  },
+  "pour": {
+    "file": "pour.mp3",
+    "duration": 4.5,
+    "use": "Rót cà phê/nước vào tách — cảnh pha, rót",
+    "license": "CC0 1.0 (public domain, không cần ghi nguồn)",
+    "source": "https://freesound.org/people/Maajora/sounds/432775"
+  },
+  "gunshot": {
+    "file": "gunshot.mp3",
+    "duration": 1.6,
+    "use": "Một phát súng ngắn ngoài trời — ám sát, nổ súng (dùng tiết chế)",
+    "license": "CC0 1.0 (public domain, không cần ghi nguồn)",
+    "source": "https://freesound.org/people/craigsmith/sounds/675647"
+  },
+  "bee": {
+    "file": "bee.mp3",
+    "duration": 2.5,
+    "use": "Ong vo ve — hoa, ong, tổ ong",
+    "license": "CC0 1.0 (public domain, không cần ghi nguồn)",
+    "source": "https://freesound.org/people/JonCon_Library/sounds/481647"
+  },
+  "clock": {
+    "file": "clock.mp3",
+    "duration": 5.5,
+    "use": "Đồng hồ tích tắc — thời gian trôi, chờ đợi, mệt mỏi",
+    "license": "CC0 1.0 (public domain, không cần ghi nguồn)",
+    "source": "https://freesound.org/people/olver/sounds/130388"
+  },
+  "syn-riser": {
+    "file": "syn-riser.mp3",
+    "duration": 2.2,
+    "use": "Tiếng dâng lên 2 s trước cao trào, trước khi lật mở chi tiết lớn",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-downer": {
+    "file": "syn-downer.mp3",
+    "duration": 1.8,
+    "use": "Tiếng tụt xuống: thất bại, sụp đổ, hạ màn",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-sub-boom": {
+    "file": "syn-sub-boom.mp3",
+    "duration": 1.6,
+    "use": "Tiếng bùm trầm: tiêu đề lớn đập xuống, con số gây sốc",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-hit-low": {
+    "file": "syn-hit-low.mp3",
+    "duration": 0.5,
+    "use": "Cú đập trầm ngắn: impactFrame, shakeHit, con dấu lớn",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-tick": {
+    "file": "syn-tick.mp3",
+    "duration": 0.03,
+    "use": "1 tiếng tích: bộ đếm nhảy số, chấm xuất hiện trên bản đồ",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-tock": {
+    "file": "syn-tock.mp3",
+    "duration": 0.04,
+    "use": "1 tiếng tắc (đi cặp với tick)",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-clock-loop": {
+    "file": "syn-clock-loop.mp3",
+    "duration": 4.0,
+    "use": "Đồng hồ tích tắc 4 s: clockTick, pendulum, chờ đợi",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-bell": {
+    "file": "syn-bell.mp3",
+    "duration": 2.5,
+    "use": "Chuông nhỏ: mốc năm, ý tưởng, chuyển đoạn nhẹ",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-ding": {
+    "file": "syn-ding.mp3",
+    "duration": 1.2,
+    "use": "Ding cao: đáp án đúng, điểm nhấn nhỏ, pinDrop",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-chime-up": {
+    "file": "syn-chime-up.mp3",
+    "duration": 2.4,
+    "use": "Chuỗi chuông đi lên: tin tốt, thành công, mở ra",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-chime-down": {
+    "file": "syn-chime-down.mp3",
+    "duration": 2.4,
+    "use": "Chuỗi chuông đi xuống: thất vọng, mất mát nhẹ",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-gong": {
+    "file": "syn-gong.mp3",
+    "duration": 4.5,
+    "use": "Cồng: triều đình, phương Đông, sự kiện trọng đại",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-church-bell": {
+    "file": "syn-church-bell.mp3",
+    "duration": 5.0,
+    "use": "Chuông nhà thờ lớn: tang lễ, lễ đăng quang, thời Trung cổ",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-glass-ting": {
+    "file": "syn-glass-ting.mp3",
+    "duration": 0.9,
+    "use": "Ly thuỷ tinh keng: sparkle, eyeShine, tiệc tùng",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-heartbeat": {
+    "file": "syn-heartbeat.mp3",
+    "duration": 3.0,
+    "use": "Nhịp tim chậm 3 s: heartCam, pulseVignette, hồi hộp",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-heartbeat-fast": {
+    "file": "syn-heartbeat-fast.mp3",
+    "duration": 2.4,
+    "use": "Nhịp tim nhanh: sợ hãi, rượt đuổi",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-wind": {
+    "file": "syn-wind.mp3",
+    "duration": 6.0,
+    "use": "Gió 6 s: windLines, gust, sa mạc, biển",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-rain": {
+    "file": "syn-rain.mp3",
+    "duration": 6.0,
+    "use": "Mưa 6 s: rain, drizzle, downpour",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-thunder": {
+    "file": "syn-thunder.mp3",
+    "duration": 4.5,
+    "use": "Sấm rền: lightning, thunderFlash, stormRoll",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-fire-crackle": {
+    "file": "syn-fire-crackle.mp3",
+    "duration": 6.0,
+    "use": "Lửa cháy lách tách 6 s: fire, candleFlame, wildfire",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-waves-soft": {
+    "file": "syn-waves-soft.mp3",
+    "duration": 7.0,
+    "use": "Sóng vỗ nhẹ 7 s: waves, tideLine, cảng",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-steam-hiss": {
+    "file": "syn-steam-hiss.mp3",
+    "duration": 1.6,
+    "use": "Hơi nước xì: steam, geyser, đầu máy hơi nước",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-coin": {
+    "file": "syn-coin.mp3",
+    "duration": 0.6,
+    "use": "1 đồng xu keng: coinStacks, tiền, giá cả",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-coins": {
+    "file": "syn-coins.mp3",
+    "duration": 1.4,
+    "use": "Nhiều đồng xu rơi: coinRain, lợi nhuận, thuế",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-pop-soft": {
+    "file": "syn-pop-soft.mp3",
+    "duration": 0.07,
+    "use": "Pop mềm: thẻ chữ bật ra, bong bóng suy nghĩ",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-bubble": {
+    "file": "syn-bubble.mp3",
+    "duration": 1.2,
+    "use": "Bong bóng sủi: bubbles, underwater, thí nghiệm",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-whoosh-fast": {
+    "file": "syn-whoosh-fast.mp3",
+    "duration": 0.35,
+    "use": "Vút nhanh 0,35 s: whipPan, slide, vật bay qua",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-whoosh-slow": {
+    "file": "syn-whoosh-slow.mp3",
+    "duration": 1.2,
+    "use": "Vút chậm 1,2 s: chuyển cảnh dài, pushIn, dollyDepth",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-swish-up": {
+    "file": "syn-swish-up.mp3",
+    "duration": 0.25,
+    "use": "Xoẹt lên: gạch chân, mũi tên vẽ ra, underline",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-swish-down": {
+    "file": "syn-swish-down.mp3",
+    "duration": 0.25,
+    "use": "Xoẹt xuống: strikeOut, slashMark, vật rơi",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-pen-scratch": {
+    "file": "syn-pen-scratch.mp3",
+    "duration": 1.4,
+    "use": "Bút sột soạt 1,4 s: inkWrite, routeDash, ký tên",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-pencil-line": {
+    "file": "syn-pencil-line.mp3",
+    "duration": 0.5,
+    "use": "1 nét bút chì: circleMark, highlightBox, nét vẽ tay",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-scribble": {
+    "file": "syn-scribble.mp3",
+    "duration": 0.9,
+    "use": "Nguệch ngoạc: scribbleOut, xoá tên",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-stamp-thump": {
+    "file": "syn-stamp-thump.mp3",
+    "duration": 0.22,
+    "use": "Đóng dấu: rubberStamp, waxSeal, punchHoles",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-paper-slide": {
+    "file": "syn-paper-slide.mp3",
+    "duration": 0.5,
+    "use": "Giấy trượt: ảnh thật dán vào, paperFlyIn, cardFloat",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-morse": {
+    "file": "syn-morse.mp3",
+    "duration": 2.0,
+    "use": "Tín hiệu morse: signalLamp, netPulse, điện báo",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-telegraph": {
+    "file": "syn-telegraph.mp3",
+    "duration": 1.6,
+    "use": "Máy điện báo lách cách: tin truyền đi, sở giao dịch",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-type-key": {
+    "file": "syn-type-key.mp3",
+    "duration": 0.12,
+    "use": "1 phím máy chữ: chữ hiện từng ký tự (lặp theo nhịp)",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-drum-hit": {
+    "file": "syn-drum-hit.mp3",
+    "duration": 0.5,
+    "use": "1 tiếng trống: nhấn mạnh mốc, bước ngoặt",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-war-drum": {
+    "file": "syn-war-drum.mp3",
+    "duration": 3.0,
+    "use": "Trống trận 3 s: hành quân, frontLine, chiến tranh",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-drum-roll": {
+    "file": "syn-drum-roll.mp3",
+    "duration": 2.2,
+    "use": "Trống dồn 2 s rồi chốt: công bố kết quả, lật bài",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-tension-drone": {
+    "file": "syn-tension-drone.mp3",
+    "duration": 7.0,
+    "use": "Nền trầm căng thẳng 7 s: dreadPush, loomingShadow, âm mưu",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-reveal-pad": {
+    "file": "syn-reveal-pad.mp3",
+    "duration": 4.0,
+    "use": "Hợp âm trưởng nở ra 4 s: lời giải, dawnBand, kết mở sáng",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-dark-pad": {
+    "file": "syn-dark-pad.mp3",
+    "duration": 4.0,
+    "use": "Hợp âm tối 4 s: tin dữ, inkShadow, mặt trái câu chuyện",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-shimmer": {
+    "file": "syn-shimmer.mp3",
+    "duration": 2.0,
+    "use": "Lấp lánh 2 s: goldShine, starfield, kho báu",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-sparkle-up": {
+    "file": "syn-sparkle-up.mp3",
+    "duration": 1.1,
+    "use": "Rải nốt cao đi lên: starBurst, phép màu, phát minh",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-success": {
+    "file": "syn-success.mp3",
+    "duration": 0.9,
+    "use": "2 nốt đi lên: đúng rồi, đạt được, ký kết",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-fail": {
+    "file": "syn-fail.mp3",
+    "duration": 1.0,
+    "use": "2 nốt đi xuống: sai, thất bại, bị từ chối",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-error-buzz": {
+    "file": "syn-error-buzz.mp3",
+    "duration": 0.4,
+    "use": "Buzz: censorBlocks, cấm, sai lầm",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-pluck": {
+    "file": "syn-pluck.mp3",
+    "duration": 0.9,
+    "use": "1 tiếng gảy dây: thẻ chữ xuất hiện, chấm trên timeline",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-harp-gliss": {
+    "file": "syn-harp-gliss.mp3",
+    "duration": 1.8,
+    "use": "Đàn hạc lướt lên: flashbackHaze, memoryRipple, giấc mơ",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-anvil": {
+    "file": "syn-anvil.mp3",
+    "duration": 0.9,
+    "use": "Búa đập đe: lò rèn, weldSparks, công xưởng",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-sword-clash": {
+    "file": "syn-sword-clash.mp3",
+    "duration": 1.1,
+    "use": "Kiếm chạm kiếm: sparkClash, slashMark, đấu tay đôi",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-arrow-fly": {
+    "file": "syn-arrow-fly.mp3",
+    "duration": 0.7,
+    "use": "Tên bay rồi cắm phập: arrowVolley, crosshair, routeArrow tới đích",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-cannon": {
+    "file": "syn-cannon.mp3",
+    "duration": 2.2,
+    "use": "Đại bác nổ: blast, hải chiến, vây thành",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-explosion-far": {
+    "file": "syn-explosion-far.mp3",
+    "duration": 3.5,
+    "use": "Tiếng nổ xa: chiến tranh ở hậu cảnh, mỏ đá",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-footsteps": {
+    "file": "syn-footsteps.mp3",
+    "duration": 2.4,
+    "use": "4 bước chân: walkCam, footsteps, nhân vật tới",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-knock": {
+    "file": "syn-knock.mp3",
+    "duration": 0.9,
+    "use": "Gõ cửa 3 tiếng: tin tới, doorLight, kẻ lạ",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-door-creak": {
+    "file": "syn-door-creak.mp3",
+    "duration": 1.0,
+    "use": "Cửa kẹt mở: doorsOpen, bí mật, nhà kho",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-train-chug": {
+    "file": "syn-train-chug.mp3",
+    "duration": 3.0,
+    "use": "Tàu hơi nước tăng tốc: đường sắt, cách mạng công nghiệp",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-ship-horn": {
+    "file": "syn-ship-horn.mp3",
+    "duration": 2.4,
+    "use": "Còi tàu thuỷ: shipRoute, rời cảng, di cư",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-wobble": {
+    "file": "syn-wobble.mp3",
+    "duration": 0.8,
+    "use": "Lảo đảo hài: dizzy, doubleVision, nhân vật choáng",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-slide-up": {
+    "file": "syn-slide-up.mp3",
+    "duration": 0.45,
+    "use": "Còi trượt lên: barsRise, lineGraph tăng vọt",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-slide-down": {
+    "file": "syn-slide-down.mp3",
+    "duration": 0.6,
+    "use": "Còi trượt xuống: giá sập, sinking, rơi",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-boing": {
+    "file": "syn-boing.mp3",
+    "duration": 0.7,
+    "use": "Boing: squash, surprise, chi tiết hài",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-count-beep": {
+    "file": "syn-count-beep.mp3",
+    "duration": 3.6,
+    "use": "Đếm ngược 3-2-1: timeline, fuseBurn, hạn chót",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-radio-static": {
+    "file": "syn-radio-static.mp3",
+    "duration": 3.0,
+    "use": "Nhiễu radio 3 s: tin chiến sự, frameJump, thập niên 1930–40",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-film-reel": {
+    "file": "syn-film-reel.mp3",
+    "duration": 4.0,
+    "use": "Máy chiếu phim quay 4 s: magicLantern, sprocketBands, tư liệu",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-glitter-drop": {
+    "file": "syn-glitter-drop.mp3",
+    "duration": 1.2,
+    "use": "Rải nốt cao đi xuống: tuyết, sao rơi, confetti",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  },
+  "syn-tremolo-low": {
+    "file": "syn-tremolo-low.mp3",
+    "duration": 3.0,
+    "use": "Dây trầm rung 3 s dâng dần: trước cú twist, vertigo",
+    "license": "Tự tổng hợp (scripts/make_sfx.py), không bản quyền, không cần ghi nguồn",
+    "source": "scripts/make_sfx.py"
+  }
+}

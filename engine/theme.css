@@ -1,0 +1,241 @@
+/* faceless-studio theme: antique paper palette + fonts. A project links it as engine/theme.css (via its engine junction). */
+
+/* Fonts: generated from node_modules/@fontsource (Vietnamese + Latin subsets). Inline @font-face so HyperFrames lint sees it. */
+/* fraunces-vietnamese-400-normal */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(../node_modules/@fontsource/fraunces/files/fraunces-vietnamese-400-normal.woff2) format('woff2'), url(../node_modules/@fontsource/fraunces/files/fraunces-vietnamese-400-normal.woff) format('woff');
+  unicode-range: U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;
+}
+
+/* fraunces-latin-ext-400-normal */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(../node_modules/@fontsource/fraunces/files/fraunces-latin-ext-400-normal.woff2) format('woff2'), url(../node_modules/@fontsource/fraunces/files/fraunces-latin-ext-400-normal.woff) format('woff');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+/* fraunces-latin-400-normal */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(../node_modules/@fontsource/fraunces/files/fraunces-latin-400-normal.woff2) format('woff2'), url(../node_modules/@fontsource/fraunces/files/fraunces-latin-400-normal.woff) format('woff');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+/* fraunces-vietnamese-700-normal */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(../node_modules/@fontsource/fraunces/files/fraunces-vietnamese-700-normal.woff2) format('woff2'), url(../node_modules/@fontsource/fraunces/files/fraunces-vietnamese-700-normal.woff) format('woff');
+  unicode-range: U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;
+}
+
+/* fraunces-latin-ext-700-normal */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(../node_modules/@fontsource/fraunces/files/fraunces-latin-ext-700-normal.woff2) format('woff2'), url(../node_modules/@fontsource/fraunces/files/fraunces-latin-ext-700-normal.woff) format('woff');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+/* fraunces-latin-700-normal */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(../node_modules/@fontsource/fraunces/files/fraunces-latin-700-normal.woff2) format('woff2'), url(../node_modules/@fontsource/fraunces/files/fraunces-latin-700-normal.woff) format('woff');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+/* fraunces-vietnamese-900-normal */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(../node_modules/@fontsource/fraunces/files/fraunces-vietnamese-900-normal.woff2) format('woff2'), url(../node_modules/@fontsource/fraunces/files/fraunces-vietnamese-900-normal.woff) format('woff');
+  unicode-range: U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;
+}
+
+/* fraunces-latin-ext-900-normal */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(../node_modules/@fontsource/fraunces/files/fraunces-latin-ext-900-normal.woff2) format('woff2'), url(../node_modules/@fontsource/fraunces/files/fraunces-latin-ext-900-normal.woff) format('woff');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+/* fraunces-latin-900-normal */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(../node_modules/@fontsource/fraunces/files/fraunces-latin-900-normal.woff2) format('woff2'), url(../node_modules/@fontsource/fraunces/files/fraunces-latin-900-normal.woff) format('woff');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+/* fraunces-vietnamese-700-italic */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url(../node_modules/@fontsource/fraunces/files/fraunces-vietnamese-700-italic.woff2) format('woff2'), url(../node_modules/@fontsource/fraunces/files/fraunces-vietnamese-700-italic.woff) format('woff');
+  unicode-range: U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;
+}
+
+/* fraunces-latin-ext-700-italic */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url(../node_modules/@fontsource/fraunces/files/fraunces-latin-ext-700-italic.woff2) format('woff2'), url(../node_modules/@fontsource/fraunces/files/fraunces-latin-ext-700-italic.woff) format('woff');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+/* fraunces-latin-700-italic */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url(../node_modules/@fontsource/fraunces/files/fraunces-latin-700-italic.woff2) format('woff2'), url(../node_modules/@fontsource/fraunces/files/fraunces-latin-700-italic.woff) format('woff');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+/* special-elite-latin-ext-400-normal */
+@font-face {
+  font-family: 'Special Elite';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(../node_modules/@fontsource/special-elite/files/special-elite-latin-ext-400-normal.woff2) format('woff2'), url(../node_modules/@fontsource/special-elite/files/special-elite-latin-ext-400-normal.woff) format('woff');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+/* special-elite-latin-400-normal */
+@font-face {
+  font-family: 'Special Elite';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(../node_modules/@fontsource/special-elite/files/special-elite-latin-400-normal.woff2) format('woff2'), url(../node_modules/@fontsource/special-elite/files/special-elite-latin-400-normal.woff) format('woff');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+/* pinyon-script-vietnamese-400-normal */
+@font-face {
+  font-family: 'Pinyon Script';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(../node_modules/@fontsource/pinyon-script/files/pinyon-script-vietnamese-400-normal.woff2) format('woff2'), url(../node_modules/@fontsource/pinyon-script/files/pinyon-script-vietnamese-400-normal.woff) format('woff');
+  unicode-range: U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;
+}
+
+/* pinyon-script-latin-ext-400-normal */
+@font-face {
+  font-family: 'Pinyon Script';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(../node_modules/@fontsource/pinyon-script/files/pinyon-script-latin-ext-400-normal.woff2) format('woff2'), url(../node_modules/@fontsource/pinyon-script/files/pinyon-script-latin-ext-400-normal.woff) format('woff');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+/* pinyon-script-latin-400-normal */
+@font-face {
+  font-family: 'Pinyon Script';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(../node_modules/@fontsource/pinyon-script/files/pinyon-script-latin-400-normal.woff2) format('woff2'), url(../node_modules/@fontsource/pinyon-script/files/pinyon-script-latin-400-normal.woff) format('woff');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+:root {
+  --paper: #F7EED6;
+  --ink: #3B2818;
+  --accent: #C83E2B;
+  --fiber: #FFF8E6;
+  --font-title: "Fraunces", Georgia, serif;
+  --font-card: "Special Elite", "Courier New", monospace;
+  --font-hand: "Pinyon Script", "Fraunces", cursive;
+}
+
+/* Title: Fraunces in ink; wrap the key word in <em> for the red accent. */
+.fs-title {
+  font-family: var(--font-title);
+  font-weight: 900;
+  font-size: 120px;
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.fs-title em { font-style: italic; font-weight: 700; color: var(--accent); }
+
+/* Text card: Special Elite typewriter text; roughCard.js draws the hand-drawn frame around it. */
+.fs-card {
+  position: absolute;
+  font-family: var(--font-card);
+  font-size: 40px;
+  line-height: 1.35;
+  color: var(--ink);
+  padding: 36px 48px;
+}
+.fs-card > svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+
+/* Quill handwriting (Pinyon Script): only for text being written on paper inside a scene (letters, decrees, ledgers, signatures).
+   Not for titles, cards or subtitles. Large sizes only: thin strokes vanish below ~44px on a phone. */
+.fs-hand {
+  font-family: var(--font-hand);
+  font-size: 64px;
+  line-height: 1.3;
+  color: var(--ink);
+}
+
+/* Handwriting overlay (scripts/kit.mjs handHtml): one .ln per line, revealed by kit.js writeHand. */
+.zf .fs-hand { position: absolute; }
+.fs-hand .ln { width: max-content; white-space: nowrap; }
+
+/* Component kit overlay (scripts/kit.mjs kitHtml): full-frame box that follows the scene zoom, pieces placed by kit.js. */
+.zf { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; pointer-events: none; }
+.kit { position: absolute; left: 0; top: 0; width: 0; height: 0; }
+.kit .kp, .kit img { position: absolute; left: 0; top: 0; }
+.kit .kp { width: 0; height: 0; }
+
+/* Full-frame canvas for paper ground or shader layers. */
+.fs-fill { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+
+/* Masking tape over the top corners of a pasted real photo (.fs-card.photo): <i class="fs-tape l"></i><i class="fs-tape r"></i> */
+.fs-tape {
+  position: absolute; top: -18px; width: 150px; height: 46px; z-index: 2; pointer-events: none;
+  background: var(--fiber); opacity: 0.82;
+  border-left: 2px dashed rgba(59, 40, 24, 0.18); border-right: 2px dashed rgba(59, 40, 24, 0.18);
+  box-shadow: 0 2px 4px rgba(59, 40, 24, 0.18);
+}
+.fs-tape.l { left: -34px; transform: rotate(-24deg); }
+.fs-tape.r { right: -34px; transform: rotate(21deg); }
+
+/* Burned-in subtitle for long videos (English learners): one line at the bottom, the spoken word turns accent red.
+   Markup: <div class="clip ov cx fs-sub" data-kind="caption" ...><div class="cb"><span data-t data-e>word</span> ...</div></div> */
+.ov.fs-sub { left: 960px; top: 968px; z-index: 6; }
+.fs-sub .cb {
+  font-family: var(--font-title); font-weight: 700; font-size: 52px; line-height: 1.1; letter-spacing: -0.005em;
+  color: var(--ink); background: rgba(247, 238, 214, 0.92); padding: 6px 26px 12px; white-space: nowrap; border-radius: 6px;
+  box-shadow: 0 0 0 2px rgba(59, 40, 24, 0.12);
+}

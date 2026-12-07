@@ -1,0 +1,6 @@
+node_modules/
+.venv/
+.env
+.hyperframes/
+projects/*/output.mp4
+projects/*/preview_draft.mp4

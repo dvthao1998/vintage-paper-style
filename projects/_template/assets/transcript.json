@@ -1,0 +1,192 @@
+{
+ "language": "en",
+ "duration": 11.075,
+ "segments": [
+  {
+   "id": 1,
+   "start": 0.05,
+   "end": 4.47,
+   "text": "In 1650, a candle lit the desk of an Amsterdam merchant.",
+   "words": [
+    {
+     "word": "In",
+     "start": 0.05,
+     "end": 0.51,
+     "prob": 0.97
+    },
+    {
+     "word": "1650,",
+     "start": 0.51,
+     "end": 1.43,
+     "prob": 0.99
+    },
+    {
+     "word": "a",
+     "start": 1.83,
+     "end": 1.95,
+     "prob": 0.997
+    },
+    {
+     "word": "candle",
+     "start": 1.95,
+     "end": 2.35,
+     "prob": 0.996
+    },
+    {
+     "word": "lit",
+     "start": 2.35,
+     "end": 2.63,
+     "prob": 0.994
+    },
+    {
+     "word": "the",
+     "start": 2.63,
+     "end": 2.81,
+     "prob": 0.999
+    },
+    {
+     "word": "desk",
+     "start": 2.81,
+     "end": 3.15,
+     "prob": 0.981
+    },
+    {
+     "word": "of",
+     "start": 3.15,
+     "end": 3.31,
+     "prob": 0.998
+    },
+    {
+     "word": "an",
+     "start": 3.31,
+     "end": 3.41,
+     "prob": 0.984
+    },
+    {
+     "word": "Amsterdam",
+     "start": 3.41,
+     "end": 3.97,
+     "prob": 0.995
+    },
+    {
+     "word": "merchant.",
+     "start": 3.97,
+     "end": 4.47,
+     "prob": 0.992
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "start": 5.17,
+   "end": 7.85,
+   "text": "By morning, his ships were already leaving the harbor.",
+   "words": [
+    {
+     "word": "By",
+     "start": 5.17,
+     "end": 5.33,
+     "prob": 0.997
+    },
+    {
+     "word": "morning,",
+     "start": 5.33,
+     "end": 5.71,
+     "prob": 0.989
+    },
+    {
+     "word": "his",
+     "start": 6.07,
+     "end": 6.17,
+     "prob": 0.995
+    },
+    {
+     "word": "ships",
+     "start": 6.17,
+     "end": 6.49,
+     "prob": 0.994
+    },
+    {
+     "word": "were",
+     "start": 6.49,
+     "end": 6.71,
+     "prob": 0.999
+    },
+    {
+     "word": "already",
+     "start": 6.71,
+     "end": 7.13,
+     "prob": 0.997
+    },
+    {
+     "word": "leaving",
+     "start": 7.13,
+     "end": 7.39,
+     "prob": 0.999
+    },
+    {
+     "word": "the",
+     "start": 7.39,
+     "end": 7.61,
+     "prob": 0.998
+    },
+    {
+     "word": "harbor.",
+     "start": 7.61,
+     "end": 7.85,
+     "prob": 0.939
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "start": 8.45,
+   "end": 10.39,
+   "text": "Their cargo would cross half the world.",
+   "words": [
+    {
+     "word": "Their",
+     "start": 8.45,
+     "end": 8.57,
+     "prob": 0.99
+    },
+    {
+     "word": "cargo",
+     "start": 8.57,
+     "end": 9.01,
+     "prob": 1.0
+    },
+    {
+     "word": "would",
+     "start": 9.01,
+     "end": 9.25,
+     "prob": 0.999
+    },
+    {
+     "word": "cross",
+     "start": 9.25,
+     "end": 9.57,
+     "prob": 0.999
+    },
+    {
+     "word": "half",
+     "start": 9.57,
+     "end": 9.91,
+     "prob": 0.998
+    },
+    {
+     "word": "the",
+     "start": 9.91,
+     "end": 10.09,
+     "prob": 0.986
+    },
+    {
+     "word": "world.",
+     "start": 10.09,
+     "end": 10.39,
+     "prob": 0.999
+    }
+   ]
+  }
+ ]
+}
